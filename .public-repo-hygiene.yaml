@@ -33,3 +33,5 @@ allowed_top_level:
   - "docs"
   - "skills"
   - "src"
+  # The draft-rule test (OMN-26815) lives under tests/ci.
+  - "tests"
