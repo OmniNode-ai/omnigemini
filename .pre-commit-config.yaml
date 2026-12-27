@@ -1,0 +1,13 @@
+---
+# omnigemini pre-commit configuration. Install with: pre-commit install
+repos:
+  # OMN-20940: deployment and lab configuration never lives in a shipped
+  # repository. This hook runs the same check, at the same omniclaude commit,
+  # as the CI context public-repo-hygiene / deployment-config (the caller
+  # .github/workflows/public-repo-hygiene.yml). It matches by shape: no
+  # vocabulary and no token.
+  - repo: https://github.com/OmniNode-ai/omniclaude
+    rev: fcb1a9047e65c97f2577cafbc392f202afa57d36  # pragma: allowlist secret
+    hooks:
+      - id: deployment-config
+        require_serial: true

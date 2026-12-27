@@ -23,6 +23,7 @@ suppression_registry: ".public-repo-hygiene-suppressions.yaml"
 allowed_top_level:
   - ".github"
   - ".gitignore"
+  - ".pre-commit-config.yaml"
   - ".public-repo-hygiene-suppressions.yaml"
   - ".public-repo-hygiene.yaml"
   - "CLAUDE.md"
